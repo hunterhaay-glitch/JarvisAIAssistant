@@ -1,0 +1,29 @@
+# Personal data — never commit
+my-profile*.md
+*-profile.private.md
+config.json
+*.private.json
+brief.json
+brief.html
+data/
+garmin/
+exports/
+missions/
+*.fit
+*.gpx
+*.tcx
+*.csv
+
+# Secrets
+.env
+.env.*
+token*.json
+*.pem
+*.key
+.garminconnect/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/

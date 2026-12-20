@@ -1,0 +1,54 @@
+{
+  "_comment": "EXAMPLE ONLY — fake values. Copy to config.json (git-ignored) or into your dashboard database. Never commit real values.",
+  "owner": {
+    "name": "Alex",
+    "email": "you@example.com",
+    "timezone": "America/Chicago",
+    "dashboard": "<your-dashboard-url>"
+  },
+  "paths": {
+    "sync_folder": "C:\\Users\\<you>\\Documents\\jarvis-data",
+    "output_folder": "C:\\Users\\<you>\\Documents\\jarvis-data\\missions"
+  },
+  "objectives": [
+    {
+      "name": "Full-distance triathlon",
+      "date": "2028-06-01",
+      "phases": [
+        {"name": "Rebuild", "end_pct": 5},
+        {"name": "Base", "end_pct": 35},
+        {"name": "Build", "end_pct": 65},
+        {"name": "Race-specific", "end_pct": 90},
+        {"name": "Taper & race", "end_pct": 100}
+      ],
+      "progress_rule": "midpoint of the current phase"
+    },
+    {
+      "name": "Professional certification",
+      "domains": [
+        {"name": "Domain 1", "weight": 20},
+        {"name": "Domain 2", "weight": 20},
+        {"name": "Domain 3", "weight": 20},
+        {"name": "Domain 4", "weight": 20},
+        {"name": "Domain 5", "weight": 20}
+      ],
+      "progress_rule": "0.85 x sum of weights of ticked domains + 15 if exam booked"
+    }
+  ],
+  "config": {
+    "phase": "Rebuild",
+    "domains_ticked": [false, false, false, false, false],
+    "exam_date": null
+  },
+  "brief": {
+    "time": "05:40",
+    "newsletter_senders": ["newsletter@example.com"],
+    "news_topics": ["my profession's regulators", "AI tools", "markets headlines"],
+    "priorities_per_day": 3
+  },
+  "runner": {
+    "cron": "23 6-22 * * *",
+    "max_missions_per_run": 3,
+    "approval_expiry_days": 3
+  }
+}
